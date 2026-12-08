@@ -1,0 +1,16 @@
+# Dataset: redistribution not permitted (CC BY-SA 3.0, AISKYEYE team)
+VisDrone/
+yolo/
+*.zip
+
+# Training outputs and weights
+runs/
+*.pt
+
+# Python and system files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+
+

@@ -1,0 +1,17 @@
+﻿cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "Reliable and Compute-Efficient Object Detection in Aerial Imagery: An Empirical Study of Lightweight YOLO Models"
+type: software
+authors:
+  - family-names: Souguir
+    given-names: Oumaima
+    affiliation: "Independent AI Researcher"
+version: "0.1.0"
+license: MIT
+references:
+  - type: software
+    title: "Ultralytics YOLOv8"
+    authors:
+      - name: "Ultralytics"
+    version: "8.3.0"
+    url: "https://github.com/ultralytics/ultralytics"

@@ -1,0 +1,20 @@
+﻿# Experiment protocol. Source of truth for the notebook settings.
+dataset:
+  name: VisDrone2019-DET
+  splits: {train: 6471, val: 548, test_dev: 1610}
+  excluded: ["score=0 rows (ignored regions)", "category 11 (others)"]
+  zero_area_excluded: {train: 1}
+model: yolov8n.pt
+ultralytics: 8.3.0
+seed: 0
+deterministic: true
+protocol:
+  epochs: 50
+  batch: 16
+  experiments:
+    - {id: exp1, imgsz: 640}
+    - {id: exp2, imgsz: 960}
+pilot:
+  epochs: 5
+  batch: 16
+  status: "not final; see results/pilot/"

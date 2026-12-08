@@ -1,0 +1,7 @@
+﻿# Python dependencies. Versions match the Kaggle run.
+ultralytics==8.3.0
+torch
+torchvision
+pillow
+numpy
+pandas
